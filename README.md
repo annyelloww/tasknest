@@ -58,3 +58,8 @@ curl -i http://127.0.0.1:8000/requests \
 ```
 
 See the [design brief](DESIGN-BRIEF.md) for the architecture diagram, plan rules, and acceptance criteria.
+
+
+## Backup and recovery
+
+See [Practical Works 7–8](BACKUP-RECOVERY.md) for reproduction instructions.
